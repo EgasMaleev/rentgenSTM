@@ -1,0 +1,15 @@
+../Core/Src/st7735.c:14:6:ST7735_SendByte	16	static
+../Core/Src/st7735.c:21:6:ST7735_WaitLastData	4	static
+../Core/Src/st7735.c:27:6:ST7735_SendCommand	16	static
+../Core/Src/st7735.c:34:6:ST7735_SendData	16	static
+../Core/Src/st7735.c:41:6:ST7735_SendDataMultiple	24	static
+../Core/Src/st7735.c:54:6:ST7735_Init	8	static
+../Core/Src/st7735.c:150:6:ST7735_SetColAddr	24	static
+../Core/Src/st7735.c:163:6:ST7735_SetRowAddr	24	static
+../Core/Src/st7735.c:175:6:ST7735_DrawRect	40	static
+../Core/Src/st7735.c:200:6:ST7735_WriteCommand	16	static
+../Core/Src/st7735.c:205:6:ST7735_WriteData	16	static
+../Core/Src/st7735.c:210:6:ST7735_SetAddressWindow	32	static
+../Core/Src/st7735.c:227:6:ST7735_DrawPixel	24	static
+../Core/Src/st7735.c:241:6:ST7735_WriteChar	48	static
+../Core/Src/st7735.c:260:6:ST7735_WriteString	32	static
